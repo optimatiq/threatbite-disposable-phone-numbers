@@ -5,7 +5,7 @@ services — the numbers people use to get past SMS verification without giving 
 their own. With the metadata to judge each entry: country, number type, carrier, and when
 we first and last saw it.
 
-Maintained by [ThreatBite](https://threatbite.com/), the identity-signal API behind it.
+Maintained by [ThreatBite](https://threatbite.com/), an identity-signal API by [Optimatiq](https://optimatiq.com/).
 
 [![Numbers](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Foptimatiq%2Fthreatbite-disposable-phone-numbers%2Fmain%2Fmeta.json&query=%24.row_count&label=numbers)](meta.json)
 [![Built](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Foptimatiq%2Fthreatbite-disposable-phone-numbers%2Fmain%2Fmeta.json&query=%24.generated_at&label=built)](meta.json)
@@ -127,5 +127,6 @@ validation, carrier and type lookup, disposable-email checks and a JSON API — 
 **ThreatBite API**:
 
 - website: https://threatbite.com/
+- company: https://optimatiq.com/
 - on RapidAPI: https://rapidapi.com/optimatiq-optimatiq/api/threatbite-phone-number-validation-optimatiq — free tier, 500 requests/day
 - direct access or bulk feeds: [contact@optimatiq.com](mailto:contact@optimatiq.com)
