@@ -9838,6 +9838,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 12184395241;1;US;United States;fixed_line_or_mobile;;2024-10-29;2027-01-01
 12184423686;1;US;United States;fixed_line_or_mobile;;2026-08-27;2027-01-01
 12184495380;1;US;United States;fixed_line_or_mobile;;2026-08-27;2027-01-01
+12184530602;1;US;United States;fixed_line_or_mobile;;2026-12-18;2026-12-29
 12184604978;1;US;United States;fixed_line_or_mobile;;2023-05-26;2027-01-01
 12184619813;1;US;United States;fixed_line_or_mobile;;2023-03-07;2027-01-01
 12184765591;1;US;United States;fixed_line_or_mobile;;2026-08-27;2027-01-01
@@ -11592,6 +11593,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 12266399089;1;CA;Canada;fixed_line_or_mobile;;2026-11-24;2026-11-24
 12266399091;1;CA;Canada;fixed_line_or_mobile;;2026-08-27;2027-01-01
 12266399100;1;CA;Canada;fixed_line_or_mobile;;2026-11-24;2026-11-24
+12266399109;1;CA;Canada;fixed_line_or_mobile;;2026-12-18;2026-12-24
 12266399160;1;CA;Canada;fixed_line_or_mobile;;2026-11-24;2026-11-24
 12266399179;1;CA;Canada;fixed_line_or_mobile;;2026-11-24;2026-11-24
 12266399180;1;CA;Canada;fixed_line_or_mobile;;2026-11-24;2026-11-24
@@ -11855,6 +11857,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 12267052186;1;CA;Canada;fixed_line_or_mobile;;2026-12-05;2026-12-12
 12267052639;1;US;United States;fixed_line_or_mobile;;2024-11-01;2027-01-01
 12267053725;1;CA;Canada;fixed_line_or_mobile;;2026-12-14;2026-12-14
+12267054068;1;CA;Canada;fixed_line_or_mobile;;2026-12-18;2026-12-24
 12267054124;1;CA;Canada;fixed_line_or_mobile;;2026-12-14;2026-12-14
 12267054625;1;US;United States;fixed_line_or_mobile;;2023-03-06;2027-01-01
 12267055077;1;US;United States;fixed_line_or_mobile;;2023-03-07;2027-01-01
@@ -11916,7 +11919,9 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 12267564087;1;CA;Canada;fixed_line_or_mobile;;2026-03-16;2027-01-01
 12267592010;1;US;United States;fixed_line_or_mobile;;2024-11-01;2027-01-01
 12267700798;1;CA;Canada;fixed_line_or_mobile;;2026-12-14;2026-12-18
+12267703686;1;CA;Canada;fixed_line_or_mobile;;2026-12-18;2026-12-24
 12267703856;1;US;United States;fixed_line_or_mobile;;2023-03-06;2027-01-01
+12267704145;1;CA;Canada;fixed_line_or_mobile;;2026-12-18;2026-12-24
 12267705423;1;CA;Canada;fixed_line_or_mobile;;2026-10-11;2027-01-01
 12267708102;1;CA;Canada;fixed_line_or_mobile;;2026-12-14;2026-12-14
 12267708375;1;CA;Canada;fixed_line_or_mobile;;2026-12-14;2026-12-15
@@ -11927,7 +11932,9 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 12267714359;1;CA;Canada;fixed_line_or_mobile;;2026-12-14;2026-12-19
 12267714391;1;CA;Canada;fixed_line_or_mobile;;2026-12-15;2026-12-24
 12267714395;1;CA;Canada;fixed_line_or_mobile;;2026-12-14;2026-12-18
+12267714397;1;CA;Canada;fixed_line_or_mobile;;2026-12-18;2026-12-24
 12267714412;1;CA;Canada;fixed_line_or_mobile;;2026-12-14;2026-12-18
+12267714476;1;CA;Canada;fixed_line_or_mobile;;2026-12-18;2026-12-24
 12267714676;1;CA;Canada;fixed_line_or_mobile;;2026-12-14;2026-12-14
 12267714700;1;CA;Canada;fixed_line_or_mobile;;2026-12-14;2026-12-24
 12267714898;1;CA;Canada;fixed_line_or_mobile;;2026-12-14;2026-12-18
@@ -11936,10 +11943,16 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 12267732489;1;CA;Canada;fixed_line_or_mobile;;2026-08-27;2027-01-01
 12267732490;1;US;United States;fixed_line_or_mobile;;2024-11-19;2027-01-01
 12267734230;1;CA;Canada;fixed_line_or_mobile;;2026-12-12;2027-01-01
+12267734602;1;CA;Canada;fixed_line_or_mobile;;2026-12-18;2026-12-24
 12267734769;1;US;United States;fixed_line_or_mobile;;2023-03-07;2027-01-01
+12267735321;1;CA;Canada;fixed_line_or_mobile;;2026-12-18;2026-12-24
+12267736176;1;CA;Canada;fixed_line_or_mobile;;2026-12-18;2026-12-24
 12267737164;1;CA;Canada;fixed_line_or_mobile;;2026-12-15;2026-12-24
 12267737753;1;CA;Canada;fixed_line_or_mobile;;2026-12-14;2026-12-24
+12267737936;1;CA;Canada;fixed_line_or_mobile;;2026-12-18;2026-12-24
 12267737943;1;CA;Canada;fixed_line_or_mobile;;2026-12-15;2026-12-24
+12267737990;1;CA;Canada;fixed_line_or_mobile;;2026-12-18;2026-12-30
+12267738137;1;CA;Canada;fixed_line_or_mobile;;2026-12-18;2026-12-24
 12267738234;1;CA;Canada;fixed_line_or_mobile;;2026-09-25;2026-09-25
 12267738250;1;CA;Canada;fixed_line_or_mobile;;2026-09-25;2026-09-25
 12267738265;1;CA;Canada;fixed_line_or_mobile;;2026-09-25;2026-09-25
@@ -11976,6 +11989,19 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 12267738534;1;CA;Canada;fixed_line_or_mobile;;2025-12-13;2027-01-01
 12267738536;1;CA;Canada;fixed_line_or_mobile;;2026-09-25;2026-09-25
 12267738584;1;CA;Canada;fixed_line_or_mobile;;2026-12-14;2026-12-19
+12267738594;1;CA;Canada;fixed_line_or_mobile;;2026-12-18;2026-12-24
+12267738613;1;CA;Canada;fixed_line_or_mobile;;2026-12-18;2026-12-24
+12267738786;1;CA;Canada;fixed_line_or_mobile;;2026-12-18;2026-12-30
+12267738850;1;CA;Canada;fixed_line_or_mobile;;2026-12-18;2026-12-24
+12267739231;1;CA;Canada;fixed_line_or_mobile;;2026-12-18;2026-12-25
+12267739399;1;CA;Canada;fixed_line_or_mobile;;2026-12-18;2026-12-25
+12267739437;1;CA;Canada;fixed_line_or_mobile;;2026-12-18;2026-12-30
+12267739744;1;CA;Canada;fixed_line_or_mobile;;2026-12-18;2026-12-24
+12267739752;1;CA;Canada;fixed_line_or_mobile;;2026-12-18;2026-12-30
+12267739811;1;CA;Canada;fixed_line_or_mobile;;2026-12-18;2026-12-30
+12267739845;1;CA;Canada;fixed_line_or_mobile;;2026-12-18;2026-12-30
+12267740091;1;CA;Canada;fixed_line_or_mobile;;2026-12-18;2026-12-30
+12267740218;1;CA;Canada;fixed_line_or_mobile;;2026-12-18;2026-12-30
 12267740521;1;US;United States;fixed_line_or_mobile;;2023-03-06;2027-01-01
 12267741632;1;CA;Canada;fixed_line_or_mobile;;2024-12-16;2027-01-01
 12267741794;1;CA;Canada;fixed_line_or_mobile;;2025-02-27;2027-01-01
@@ -13248,6 +13274,8 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 12364664846;1;CA;Canada;fixed_line_or_mobile;;2026-07-10;2027-01-01
 12364676658;1;CA;Canada;fixed_line_or_mobile;;2026-08-27;2027-01-01
 12364732007;1;CA;Canada;fixed_line_or_mobile;;2026-09-12;2026-10-13
+12364732759;1;CA;Canada;fixed_line_or_mobile;;2026-12-18;2026-12-29
+12364732780;1;CA;Canada;fixed_line_or_mobile;;2026-12-18;2026-12-30
 12364738458;1;CA;Canada;fixed_line_or_mobile;;2026-09-12;2027-01-01
 12364744574;1;CA;Canada;fixed_line_or_mobile;;2026-09-14;2027-01-01
 12364764199;1;US;United States;fixed_line_or_mobile;;2023-12-18;2027-01-01
@@ -16574,6 +16602,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 12674918567;1;US;United States;fixed_line_or_mobile;;2026-11-07;2026-11-18
 12674926816;1;US;United States;fixed_line_or_mobile;;2023-11-13;2027-01-01
 12674946710;1;US;United States;fixed_line_or_mobile;;2026-08-27;2027-01-01
+12675026561;1;US;United States;fixed_line_or_mobile;;2026-12-18;2027-01-01
 12675070813;1;US;United States;fixed_line_or_mobile;;2026-08-27;2027-01-01
 12675088902;1;US;United States;fixed_line_or_mobile;;2024-10-29;2027-01-01
 12675109052;1;US;United States;fixed_line_or_mobile;;2024-10-29;2027-01-01
@@ -17394,6 +17423,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 12763629009;1;US;United States;fixed_line_or_mobile;;2023-11-13;2027-01-01
 12763638239;1;US;United States;fixed_line_or_mobile;;2023-05-26;2027-01-01
 12763658868;1;US;United States;fixed_line_or_mobile;;2024-01-28;2027-01-01
+12763659053;1;US;United States;fixed_line_or_mobile;;2026-12-18;2027-01-01
 12763698461;1;US;United States;fixed_line_or_mobile;;2023-11-13;2027-01-01
 12763776136;1;US;United States;fixed_line_or_mobile;;2023-11-13;2027-01-01
 12763821452;1;US;United States;fixed_line_or_mobile;;2023-04-25;2027-01-01
@@ -17948,6 +17978,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 12892368336;1;US;United States;fixed_line_or_mobile;;2023-03-06;2027-01-01
 12892462140;1;US;United States;fixed_line_or_mobile;;2024-10-29;2027-01-01
 12892462845;1;CA;Canada;fixed_line_or_mobile;;2026-10-27;2027-01-01
+12892465985;1;CA;Canada;fixed_line_or_mobile;;2026-12-18;2026-12-29
 12892589281;1;US;United States;fixed_line_or_mobile;;2024-06-26;2027-01-01
 12892657786;1;US;United States;fixed_line_or_mobile;;2023-11-13;2027-01-01
 12892667925;1;US;United States;fixed_line_or_mobile;;2024-01-01;2027-01-01
@@ -20304,6 +20335,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 13254409791;1;US;United States;fixed_line_or_mobile;;2026-08-27;2027-01-01
 13254425899;1;US;United States;fixed_line_or_mobile;;2026-02-22;2027-01-01
 13255300041;1;US;United States;fixed_line_or_mobile;;2026-06-27;2027-01-01
+13255447190;1;US;United States;fixed_line_or_mobile;;2026-12-18;2026-12-29
 13256480847;1;US;United States;fixed_line_or_mobile;;2024-11-02;2027-01-01
 13256568324;1;US;United States;fixed_line_or_mobile;;2025-03-28;2027-01-01
 13256665781;1;US;United States;fixed_line_or_mobile;;2026-03-09;2027-01-01
@@ -21271,10 +21303,12 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 13475777475;1;US;United States;fixed_line_or_mobile;;2026-12-11;2027-01-01
 13475777476;1;US;United States;fixed_line_or_mobile;;2026-12-17;2027-01-01
 13475777477;1;US;United States;fixed_line_or_mobile;;2026-12-08;2027-01-01
+13475777478;1;US;United States;fixed_line_or_mobile;;2026-12-18;2027-01-01
 13475777479;1;US;United States;fixed_line_or_mobile;;2026-12-03;2027-01-01
 13475777480;1;US;United States;fixed_line_or_mobile;;2026-12-17;2027-01-01
 13475777481;1;US;United States;fixed_line_or_mobile;;2026-12-12;2027-01-01
 13475777482;1;US;United States;fixed_line_or_mobile;;2026-12-16;2027-01-01
+13475777483;1;US;United States;fixed_line_or_mobile;;2026-12-18;2027-01-01
 13475777484;1;US;United States;fixed_line_or_mobile;;2026-12-07;2027-01-01
 13475865242;1;US;United States;fixed_line_or_mobile;;2023-04-18;2027-01-01
 13476180961;1;US;United States;fixed_line_or_mobile;;2026-08-27;2027-01-01
@@ -22013,6 +22047,8 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 13657475982;1;US;United States;fixed_line_or_mobile;;2024-10-29;2027-01-01
 13657800104;1;CA;Canada;fixed_line_or_mobile;;2026-12-17;2026-12-28
 13657800122;1;CA;Canada;fixed_line_or_mobile;;2026-12-17;2027-01-01
+13657800158;1;CA;Canada;fixed_line_or_mobile;;2026-12-18;2027-01-01
+13657800242;1;CA;Canada;fixed_line_or_mobile;;2026-12-18;2026-12-29
 13657803068;1;CA;Canada;fixed_line_or_mobile;;2026-12-14;2027-01-01
 13657964049;1;CA;Canada;fixed_line_or_mobile;;2025-09-16;2027-01-01
 13657970015;1;CA;Canada;fixed_line_or_mobile;;2026-02-25;2027-01-01
@@ -23603,6 +23639,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 14199890979;1;US;United States;fixed_line_or_mobile;;2023-03-06;2026-09-18
 14232052032;1;US;United States;fixed_line_or_mobile;;2026-08-27;2027-01-01
 14232178217;1;US;United States;fixed_line_or_mobile;;2024-12-11;2027-01-01
+14232190592;1;US;United States;fixed_line_or_mobile;;2026-12-18;2026-12-29
 14232191139;1;US;United States;fixed_line_or_mobile;;2026-12-12;2027-01-01
 14232266659;1;US;United States;fixed_line_or_mobile;;2026-08-27;2027-01-01
 14232515385;1;US;United States;fixed_line_or_mobile;;2026-04-17;2027-01-01
@@ -25534,6 +25571,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 14582168763;1;US;United States;fixed_line_or_mobile;;2026-11-27;2027-01-01
 14582196574;1;US;United States;fixed_line_or_mobile;;2026-04-13;2027-01-01
 14582198154;1;US;United States;fixed_line_or_mobile;;2026-08-27;2027-01-01
+14582203704;1;US;United States;fixed_line_or_mobile;;2026-12-18;2026-12-30
 14582270558;1;US;United States;fixed_line_or_mobile;;2026-11-10;2026-11-21
 14582276802;1;US;United States;fixed_line_or_mobile;;2023-03-06;2027-01-01
 14582289134;1;US;United States;fixed_line_or_mobile;;2026-05-07;2027-01-01
@@ -27191,6 +27229,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 15089346135;1;US;United States;fixed_line_or_mobile;;2025-01-30;2027-01-01
 15089388463;1;US;United States;fixed_line_or_mobile;;2024-09-22;2027-01-01
 15089388973;1;US;United States;fixed_line_or_mobile;;2023-03-06;2027-01-01
+15089395133;1;US;United States;fixed_line_or_mobile;;2026-12-18;2026-12-29
 15089446925;1;US;United States;fixed_line_or_mobile;;2025-04-27;2027-01-01
 15089480541;1;US;United States;fixed_line_or_mobile;;2026-04-08;2027-01-01
 15089553699;1;US;United States;fixed_line_or_mobile;;2023-11-16;2027-01-01
@@ -33439,6 +33478,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 16615935733;1;US;United States;fixed_line_or_mobile;;2024-10-29;2027-01-01
 16616057432;1;US;United States;fixed_line_or_mobile;;2025-07-30;2027-01-01
 16616779864;1;US;United States;fixed_line_or_mobile;;2024-12-29;2027-01-01
+16616958853;1;US;United States;fixed_line_or_mobile;;2026-12-18;2026-12-29
 16617528026;1;US;United States;fixed_line_or_mobile;;2026-05-20;2027-01-01
 16617689283;1;US;United States;fixed_line_or_mobile;;2026-07-08;2027-01-01
 16617762749;1;US;United States;fixed_line_or_mobile;;2025-06-19;2027-01-01
@@ -35462,6 +35502,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 17269005069;1;US;United States;fixed_line_or_mobile;;2023-03-06;2027-01-01
 17272505780;1;US;United States;fixed_line_or_mobile;;2025-04-23;2027-01-01
 17272662208;1;US;United States;fixed_line_or_mobile;;2024-11-27;2027-01-01
+17272749116;1;US;United States;fixed_line_or_mobile;;2026-12-18;2027-01-01
 17272870079;1;US;United States;fixed_line_or_mobile;;2023-11-13;2027-01-01
 17272871417;1;US;United States;fixed_line_or_mobile;;2023-04-18;2027-01-01
 17272876669;1;US;United States;fixed_line_or_mobile;;2023-05-26;2027-01-01
@@ -35989,11 +36030,13 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 17602300066;1;US;United States;fixed_line_or_mobile;;2026-08-27;2027-01-01
 17602395941;1;US;United States;fixed_line_or_mobile;;2023-05-26;2027-01-01
 17602680214;1;US;United States;fixed_line_or_mobile;;2025-03-03;2027-01-01
+17602731661;1;US;United States;fixed_line_or_mobile;;2026-12-18;2027-01-01
 17602767249;1;US;United States;fixed_line_or_mobile;;2026-01-01;2027-01-01
 17602781253;1;US;United States;fixed_line_or_mobile;;2023-03-06;2027-01-01
 17602874113;1;US;United States;fixed_line_or_mobile;;2026-12-12;2027-01-01
 17602874114;1;US;United States;fixed_line_or_mobile;;2026-12-09;2027-01-01
 17602874115;1;US;United States;fixed_line_or_mobile;;2026-12-04;2027-01-01
+17602874116;1;US;United States;fixed_line_or_mobile;;2026-12-18;2027-01-01
 17602874117;1;US;United States;fixed_line_or_mobile;;2026-12-11;2027-01-01
 17602874118;1;US;United States;fixed_line_or_mobile;;2026-12-16;2027-01-01
 17602874119;1;US;United States;fixed_line_or_mobile;;2026-12-07;2027-01-01
@@ -44212,6 +44255,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 19392204372;1;PR;Puerto Rico;fixed_line_or_mobile;;2026-10-18;2026-11-03
 19392204374;1;PR;Puerto Rico;fixed_line_or_mobile;;2026-10-18;2026-11-03
 19392204376;1;PR;Puerto Rico;fixed_line_or_mobile;;2026-10-19;2026-11-05
+19392204384;1;PR;Puerto Rico;fixed_line_or_mobile;;2026-12-18;2026-12-31
 19392301008;1;PR;Puerto Rico;fixed_line_or_mobile;;2026-03-16;2027-01-01
 19392301035;1;PR;Puerto Rico;fixed_line_or_mobile;;2026-12-02;2026-12-28
 19392301037;1;PR;Puerto Rico;fixed_line_or_mobile;;2026-03-17;2027-01-01
@@ -44315,6 +44359,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 19392980248;1;PR;Puerto Rico;fixed_line_or_mobile;;2025-11-24;2027-01-01
 19392980251;1;PR;Puerto Rico;fixed_line_or_mobile;;2026-09-12;2026-09-26
 19392980261;1;PR;Puerto Rico;fixed_line_or_mobile;;2026-06-03;2027-01-01
+19392980262;1;PR;Puerto Rico;fixed_line_or_mobile;;2026-12-18;2027-01-01
 19392980270;1;PR;Puerto Rico;fixed_line_or_mobile;;2026-03-15;2027-01-01
 19392980304;1;PR;Puerto Rico;fixed_line_or_mobile;;2026-07-05;2027-01-01
 19392980335;1;PR;Puerto Rico;fixed_line_or_mobile;;2026-02-07;2027-01-01
@@ -44628,6 +44673,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 19396090032;1;PR;Puerto Rico;fixed_line_or_mobile;;2026-05-26;2027-01-01
 19396090053;1;PR;Puerto Rico;fixed_line_or_mobile;;2026-11-22;2026-12-23
 19396090064;1;PR;Puerto Rico;fixed_line_or_mobile;;2026-03-22;2026-03-29
+19396090106;1;PR;Puerto Rico;fixed_line_or_mobile;;2026-12-18;2026-12-29
 19396090118;1;PR;Puerto Rico;fixed_line_or_mobile;;2026-09-19;2026-10-25
 19396090122;1;PR;Puerto Rico;fixed_line_or_mobile;;2026-12-14;2026-12-31
 19396090139;1;PR;Puerto Rico;fixed_line_or_mobile;;2026-02-24;2027-01-01
@@ -44779,6 +44825,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 19398930397;1;PR;Puerto Rico;fixed_line_or_mobile;;2026-05-27;2027-01-01
 19399109218;1;US;United States;fixed_line_or_mobile;CENTENNIAL;2024-10-29;2027-01-01
 19399150012;1;PR;Puerto Rico;fixed_line_or_mobile;;2026-03-03;2027-01-01
+19399150025;1;PR;Puerto Rico;fixed_line_or_mobile;;2026-12-18;2027-01-01
 19399150159;1;PR;Puerto Rico;fixed_line_or_mobile;;2026-01-01;2027-01-01
 19399281053;1;PR;Puerto Rico;fixed_line_or_mobile;;2026-01-02;2027-01-01
 19399281063;1;PR;Puerto Rico;fixed_line_or_mobile;;2026-04-23;2027-01-01
@@ -45283,9 +45330,11 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 19705528972;1;US;United States;fixed_line_or_mobile;;2026-12-13;2027-01-01
 19705528974;1;US;United States;fixed_line_or_mobile;;2026-12-11;2027-01-01
 19705528975;1;US;United States;fixed_line_or_mobile;;2026-12-16;2027-01-01
+19705528976;1;US;United States;fixed_line_or_mobile;;2026-12-18;2027-01-01
 19705528977;1;US;United States;fixed_line_or_mobile;;2026-12-03;2027-01-01
 19705528978;1;US;United States;fixed_line_or_mobile;;2026-12-14;2027-01-01
 19705528979;1;US;United States;fixed_line_or_mobile;;2026-12-12;2027-01-01
+19705528980;1;US;United States;fixed_line_or_mobile;;2026-12-18;2027-01-01
 19705528981;1;US;United States;fixed_line_or_mobile;;2026-12-12;2027-01-01
 19705528982;1;US;United States;fixed_line_or_mobile;;2026-12-10;2027-01-01
 19705528983;1;US;United States;fixed_line_or_mobile;;2026-12-15;2027-01-01
@@ -46167,6 +46216,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 19898885952;1;US;United States;fixed_line_or_mobile;;2026-11-08;2027-01-01
 19898885953;1;US;United States;fixed_line_or_mobile;;2026-11-05;2027-01-01
 19898885954;1;US;United States;fixed_line_or_mobile;;2026-11-15;2027-01-01
+19898885955;1;US;United States;fixed_line_or_mobile;;2026-12-18;2027-01-01
 19898885956;1;US;United States;fixed_line_or_mobile;;2026-12-09;2027-01-01
 19898885957;1;US;United States;fixed_line_or_mobile;;2026-12-14;2027-01-01
 19898885958;1;US;United States;fixed_line_or_mobile;;2026-12-07;2027-01-01
@@ -46174,7 +46224,9 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 19898885960;1;US;United States;fixed_line_or_mobile;;2026-12-06;2027-01-01
 19898885961;1;US;United States;fixed_line_or_mobile;;2026-12-09;2027-01-01
 19898885962;1;US;United States;fixed_line_or_mobile;;2026-12-10;2027-01-01
+19898885963;1;US;United States;fixed_line_or_mobile;;2026-12-18;2027-01-01
 19898885964;1;US;United States;fixed_line_or_mobile;;2026-12-12;2027-01-01
+19898885965;1;US;United States;fixed_line_or_mobile;;2026-12-18;2027-01-01
 19898885966;1;US;United States;fixed_line_or_mobile;;2026-12-11;2027-01-01
 19898885967;1;US;United States;fixed_line_or_mobile;;2026-12-07;2027-01-01
 19898885968;1;US;United States;fixed_line_or_mobile;;2026-12-10;2027-01-01
@@ -46183,6 +46235,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 19898885971;1;US;United States;fixed_line_or_mobile;;2026-12-08;2027-01-01
 19898885972;1;US;United States;fixed_line_or_mobile;;2026-12-13;2027-01-01
 19898885973;1;US;United States;fixed_line_or_mobile;;2026-12-07;2027-01-01
+19898885974;1;US;United States;fixed_line_or_mobile;;2026-12-18;2027-01-01
 19898885975;1;US;United States;fixed_line_or_mobile;;2026-12-15;2027-01-01
 19898885976;1;US;United States;fixed_line_or_mobile;;2026-12-14;2027-01-01
 19898885978;1;US;United States;fixed_line_or_mobile;;2026-12-08;2027-01-01
@@ -46194,12 +46247,14 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 19898885984;1;US;United States;fixed_line_or_mobile;;2026-12-13;2027-01-01
 19898885985;1;US;United States;fixed_line_or_mobile;;2026-12-17;2027-01-01
 19898885986;1;US;United States;fixed_line_or_mobile;;2026-12-12;2027-01-01
+19898885987;1;US;United States;fixed_line_or_mobile;;2026-12-18;2027-01-01
 19898885988;1;US;United States;fixed_line_or_mobile;;2026-12-06;2027-01-01
 19898885989;1;US;United States;fixed_line_or_mobile;;2026-12-16;2027-01-01
 19898885990;1;US;United States;fixed_line_or_mobile;;2026-12-03;2027-01-01
 19898885991;1;US;United States;fixed_line_or_mobile;;2026-12-11;2027-01-01
 19898885992;1;US;United States;fixed_line_or_mobile;;2026-12-08;2027-01-01
 19898885993;1;US;United States;fixed_line_or_mobile;;2026-12-16;2027-01-01
+19898885994;1;US;United States;fixed_line_or_mobile;;2026-12-18;2027-01-01
 19898885995;1;US;United States;fixed_line_or_mobile;;2026-12-08;2027-01-01
 19898885996;1;US;United States;fixed_line_or_mobile;;2026-12-15;2027-01-01
 19898885997;1;US;United States;fixed_line_or_mobile;;2026-12-15;2027-01-01
@@ -50475,7 +50530,9 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 32468832138;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-11;2027-01-01
 32468832158;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-15;2026-12-15
 32468832159;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-14;2026-12-14
+32468832164;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-18;2026-12-30
 32468832166;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-13;2027-01-01
+32468832169;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-18;2026-12-30
 32468832178;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-14;2026-12-19
 32468832189;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-16;2027-01-01
 32468832200;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-14;2026-12-14
@@ -50484,21 +50541,26 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 32468832221;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-13;2027-01-01
 32468832232;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-14;2026-12-18
 32468832238;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-09;2027-01-01
+32468832247;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-18;2026-12-24
 32468832251;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-14;2027-01-01
 32468832254;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-14;2026-12-14
 32468832259;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-14;2026-12-14
 32468832270;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-14;2026-12-24
+32468832275;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-18;2026-12-25
 32468832289;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-14;2027-01-01
 32468832299;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-14;2027-01-01
 32468832300;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-15;2026-12-24
 32468832301;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-14;2026-12-18
+32468832303;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-18;2026-12-30
 32468832305;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-14;2026-12-14
 32468832320;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-11;2027-01-01
 32468832321;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-14;2026-12-18
+32468832333;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-18;2027-01-01
 32468832334;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-14;2027-01-01
 32468832336;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-13;2027-01-01
 32468832362;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-12;2027-01-01
 32468832366;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-12;2027-01-01
+32468832368;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-18;2026-12-24
 32468832382;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-17;2027-01-01
 32468832384;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-11;2027-01-01
 32468832391;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-14;2026-12-14
@@ -50507,7 +50569,9 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 32468832406;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-16;2027-01-01
 32468832409;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-16;2027-01-01
 32468832413;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-15;2027-01-01
+32468832433;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-18;2026-12-24
 32468832439;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-09;2027-01-01
+32468832448;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-18;2026-12-24
 32468832465;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-14;2026-12-14
 32468832467;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-14;2026-12-14
 32468832468;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-14;2026-12-14
@@ -50518,11 +50582,15 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 32468832507;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-14;2026-12-24
 32468832514;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-16;2027-01-01
 32468832521;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-11;2027-01-01
+32468832528;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-18;2027-01-01
 32468832532;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-12;2027-01-01
+32468832559;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-18;2026-12-24
 32468832560;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-17;2027-01-01
+32468832581;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-18;2026-12-24
 32468832582;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-09;2027-01-01
 32468832583;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-16;2027-01-01
 32468832584;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-08;2027-01-01
+32468832601;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-18;2026-12-30
 32468832608;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-14;2026-12-14
 32468832618;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-14;2027-01-01
 32468832621;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-14;2027-01-01
@@ -50530,32 +50598,41 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 32468832636;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-16;2027-01-01
 32468832637;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-13;2027-01-01
 32468832642;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-11;2027-01-01
+32468832648;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-18;2027-01-01
 32468832661;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-14;2026-12-18
 32468832664;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-15;2026-12-24
 32468832689;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-16;2027-01-01
+32468832690;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-18;2027-01-01
 32468832701;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-11;2027-01-01
 32468832704;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-16;2027-01-01
 32468832708;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-07;2027-01-01
 32468832725;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-13;2027-01-01
 32468832726;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-14;2026-12-18
+32468832728;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-18;2026-12-24
 32468832769;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-12;2027-01-01
 32468832772;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-16;2027-01-01
 32468832785;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-14;2026-12-14
+32468832801;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-18;2026-12-24
+32468832809;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-18;2026-12-30
 32468832810;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-14;2026-12-18
+32468832822;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-18;2027-01-01
 32468832827;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-13;2027-01-01
 32468832830;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-08;2027-01-01
 32468832836;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-13;2027-01-01
 32468832841;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-13;2027-01-01
 32468832842;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-12;2027-01-01
+32468832850;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-18;2027-01-01
 32468832851;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-14;2026-12-19
 32468832854;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-14;2026-12-14
 32468832877;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-05;2027-01-01
 32468832878;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-13;2027-01-01
 32468832882;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-15;2027-01-01
 32468832909;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-12;2027-01-01
+32468832914;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-18;2027-01-01
 32468832915;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-08;2027-01-01
 32468832941;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-16;2027-01-01
 32468832944;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-16;2027-01-01
+32468832946;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-18;2027-01-01
 32468832948;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-14;2027-01-01
 32468832952;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-13;2027-01-01
 32468832956;32;BE;Belgium;mobile;Lancelot Telecom;2026-12-16;2027-01-01
@@ -50595,6 +50672,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 33219123066;33;FR;France;fixed_line;;2026-12-17;2027-01-01
 33219123583;33;FR;France;fixed_line;;2026-12-17;2027-01-01
 33219124155;33;FR;France;fixed_line;;2026-12-17;2026-12-31
+33353351938;33;FR;France;fixed_line;;2026-12-18;2027-01-01
 33584573999;33;FR;France;fixed_line;;2026-09-26;2027-01-01
 33600849884;33;FR;France;mobile;Orange France;2026-01-16;2027-01-01
 33601331765;33;FR;France;mobile;SFR;2025-01-21;2027-01-01
@@ -62020,6 +62098,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 37066802610;370;LT;Lithuania;mobile;Tele 2;2025-10-12;2027-01-01
 37066803059;370;LT;Lithuania;mobile;Tele 2;2026-08-27;2027-01-01
 37066803574;370;LT;Lithuania;mobile;Tele 2;2026-08-27;2027-01-01
+37066803877;370;LT;Lithuania;mobile;Tele 2;2026-12-18;2027-01-01
 37066803901;370;LT;Lithuania;mobile;Tele 2;2026-12-03;2026-12-04
 37066803902;370;LT;Lithuania;mobile;Tele 2;2026-12-03;2026-12-03
 37066803904;370;LT;Lithuania;mobile;Tele 2;2026-12-03;2026-12-04
@@ -62032,6 +62111,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 37066806020;370;LT;Lithuania;mobile;Tele 2;2025-10-12;2027-01-01
 37066806072;370;LT;Lithuania;mobile;Tele 2;2025-10-12;2027-01-01
 37066806114;370;LT;Lithuania;mobile;Tele 2;2025-10-12;2027-01-01
+37066806413;370;LT;Lithuania;mobile;Tele 2;2026-12-18;2027-01-01
 37066822575;370;LT;Lithuania;mobile;;2024-04-05;2027-01-01
 37066840007;370;LT;Lithuania;mobile;Tele 2;2024-11-03;2027-01-01
 37066840065;370;LT;Lithuania;mobile;Tele 2;2026-08-27;2027-01-01
@@ -63024,6 +63104,8 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 37253663563;372;EE;Estonia;mobile;Telia Eesti AS;2024-11-03;2027-01-01
 37253672279;372;EE;Estonia;mobile;Telia Eesti AS;2024-04-28;2027-01-01
 37253681295;372;EE;Estonia;mobile;Telia Eesti AS;2024-11-03;2027-01-01
+37253686616;372;EE;Estonia;mobile;Telia Eesti AS;2026-12-18;2026-12-29
+37253686665;372;EE;Estonia;mobile;Telia Eesti AS;2026-12-18;2026-12-29
 37253703341;372;EE;Estonia;mobile;Telia Eesti AS;2024-11-03;2027-01-01
 37253706074;372;EE;Estonia;mobile;Telia Eesti AS;2026-08-27;2027-01-01
 37253706220;372;EE;Estonia;mobile;Telia Eesti AS;2026-08-27;2027-01-01
@@ -65362,6 +65444,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 41786168305;41;CH;Switzerland;mobile;Salt;2026-10-20;2027-01-01
 41786463342;41;CH;Switzerland;mobile;Salt;2026-02-14;2027-01-01
 41786599551;41;CH;Switzerland;mobile;Salt;2026-04-25;2027-01-01
+41787549221;41;CH;Switzerland;mobile;Salt;2026-12-18;2027-01-01
 41787559075;41;CH;Switzerland;mobile;Salt;2026-10-26;2027-01-01
 41787568079;41;CH;Switzerland;mobile;Salt;2026-02-12;2027-01-01
 41787594259;41;CH;Switzerland;mobile;Salt;2026-10-14;2027-01-01
@@ -66745,7 +66828,6 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 46726407171;46;SE;Sweden;mobile;SPIRIUS AB;2025-08-22;2026-01-18
 46726407172;46;SE;Sweden;mobile;SPIRIUS AB;2025-08-22;2026-01-22
 46726407180;46;SE;Sweden;mobile;SPIRIUS AB;2025-08-22;2026-01-30
-46726407185;46;SE;Sweden;mobile;SPIRIUS AB;2025-08-22;2026-01-01
 46726407186;46;SE;Sweden;mobile;SPIRIUS AB;2025-08-22;2026-01-19
 46726407189;46;SE;Sweden;mobile;SPIRIUS AB;2025-08-22;2026-01-23
 46726407196;46;SE;Sweden;mobile;SPIRIUS AB;2025-08-22;2026-01-29
@@ -66754,7 +66836,6 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 46726407227;46;SE;Sweden;mobile;SPIRIUS AB;2025-08-22;2026-01-14
 46726407234;46;SE;Sweden;mobile;SPIRIUS AB;2025-08-22;2026-01-29
 46726407235;46;SE;Sweden;mobile;SPIRIUS AB;2025-08-22;2026-01-22
-46726407239;46;SE;Sweden;mobile;SPIRIUS AB;2025-08-22;2026-01-01
 46726407245;46;SE;Sweden;mobile;SPIRIUS AB;2025-08-22;2026-01-11
 46726407246;46;SE;Sweden;mobile;SPIRIUS AB;2025-08-22;2026-01-09
 46726407255;46;SE;Sweden;mobile;SPIRIUS AB;2025-08-22;2026-01-09
@@ -71833,7 +71914,6 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 46726417694;46;SE;Sweden;mobile;SPIRIUS AB;2024-11-03;2027-01-01
 46726417697;46;SE;Sweden;mobile;SPIRIUS AB;2024-11-03;2027-01-01
 46726417699;46;SE;Sweden;mobile;SPIRIUS AB;2024-11-03;2027-01-01
-46726418100;46;SE;Sweden;mobile;SPIRIUS AB;2025-09-13;2026-01-01
 46726418108;46;SE;Sweden;mobile;SPIRIUS AB;2025-09-13;2026-01-19
 46726418121;46;SE;Sweden;mobile;SPIRIUS AB;2025-09-13;2026-01-20
 46726418123;46;SE;Sweden;mobile;SPIRIUS AB;2025-09-13;2026-01-02
@@ -71978,7 +72058,6 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 46726418473;46;SE;Sweden;mobile;SPIRIUS AB;2025-10-01;2026-01-22
 46726418476;46;SE;Sweden;mobile;SPIRIUS AB;2025-10-01;2026-01-21
 46726418481;46;SE;Sweden;mobile;SPIRIUS AB;2025-10-01;2026-01-07
-46726418486;46;SE;Sweden;mobile;SPIRIUS AB;2025-10-01;2026-01-01
 46726418488;46;SE;Sweden;mobile;SPIRIUS AB;2025-10-01;2026-01-10
 46726418490;46;SE;Sweden;mobile;SPIRIUS AB;2025-10-01;2026-02-02
 46726418491;46;SE;Sweden;mobile;SPIRIUS AB;2025-10-01;2026-02-02
@@ -72089,6 +72168,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 46727128894;46;SE;Sweden;mobile;TeliaSonera;2026-12-15;2027-01-01
 46727128909;46;SE;Sweden;mobile;TeliaSonera;2026-12-16;2027-01-01
 46727128910;46;SE;Sweden;mobile;TeliaSonera;2026-12-17;2027-01-01
+46727128918;46;SE;Sweden;mobile;TeliaSonera;2026-12-18;2027-01-01
 46727192712;46;SE;Sweden;mobile;TeliaSonera;2025-07-25;2027-01-01
 46727308486;46;SE;Sweden;mobile;TeliaSonera;2025-12-17;2027-01-01
 46727331529;46;SE;Sweden;mobile;TeliaSonera;2026-09-27;2026-09-27
@@ -73821,6 +73901,9 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 46791460494;46;SE;Sweden;mobile;;2026-12-16;2027-01-01
 46791460495;46;SE;Sweden;mobile;;2026-12-16;2027-01-01
 46791460496;46;SE;Sweden;mobile;;2026-12-16;2027-01-01
+46791460497;46;SE;Sweden;mobile;;2026-12-18;2027-01-01
+46791460498;46;SE;Sweden;mobile;;2026-12-18;2027-01-01
+46791460499;46;SE;Sweden;mobile;;2026-12-18;2027-01-01
 46791460635;46;SE;Sweden;mobile;;2026-12-15;2027-01-01
 46791460641;46;SE;Sweden;mobile;;2026-12-15;2027-01-01
 46791460647;46;SE;Sweden;mobile;;2026-12-15;2027-01-01
@@ -73835,6 +73918,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 46791460720;46;SE;Sweden;mobile;;2026-12-13;2027-01-01
 46791460724;46;SE;Sweden;mobile;;2026-12-13;2027-01-01
 46791460727;46;SE;Sweden;mobile;;2026-12-13;2027-01-01
+46791460835;46;SE;Sweden;mobile;;2026-12-18;2027-01-01
 46791460836;46;SE;Sweden;mobile;;2026-12-10;2027-01-01
 46791460837;46;SE;Sweden;mobile;;2026-12-14;2027-01-01
 46791460838;46;SE;Sweden;mobile;;2026-12-16;2027-01-01
@@ -73842,6 +73926,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 46791460840;46;SE;Sweden;mobile;;2026-12-12;2027-01-01
 46791460841;46;SE;Sweden;mobile;;2026-12-17;2027-01-01
 46791460842;46;SE;Sweden;mobile;;2026-12-17;2027-01-01
+46791460845;46;SE;Sweden;mobile;;2026-12-18;2027-01-01
 46791460847;46;SE;Sweden;mobile;;2026-12-15;2027-01-01
 46791460849;46;SE;Sweden;mobile;;2026-12-10;2027-01-01
 46791460850;46;SE;Sweden;mobile;;2026-12-15;2027-01-01
@@ -75662,6 +75747,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 61468279944;61;AU;Australia;mobile;Optus;2026-02-26;2027-01-01
 61468279945;61;AU;Australia;mobile;Optus;2026-10-29;2026-11-26
 61468279955;61;AU;Australia;mobile;Optus;2026-11-25;2026-11-26
+61468286608;61;AU;Australia;mobile;Optus;2026-12-18;2026-12-29
 61468290275;61;AU;Australia;mobile;Optus;2026-11-18;2026-12-10
 61468523950;61;AU;Australia;mobile;Optus;2024-11-03;2027-01-01
 61470850051;61;AU;Australia;mobile;;2026-09-18;2027-01-01
@@ -78040,6 +78126,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 79219263479;7;RU;Russia;mobile;MegaFon;2026-08-27;2027-01-01
 79219264669;7;RU;Russia;mobile;MegaFon;2023-05-26;2027-01-01
 79219295667;7;RU;Russia;mobile;MegaFon;2024-11-03;2027-01-01
+79219341902;7;RU;Russia;mobile;MegaFon;2026-12-18;2027-01-01
 79219349938;7;RU;Russia;mobile;MegaFon;2026-08-27;2027-01-01
 79219389894;7;RU;Russia;mobile;MegaFon;2026-08-30;2026-09-02
 79219455725;7;RU;Russia;mobile;MegaFon;2025-08-02;2027-01-01
@@ -86780,6 +86867,8 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 358414007711;358;FI;Finland;mobile;DNA;2026-12-14;2027-01-01
 358414007712;358;FI;Finland;mobile;DNA;2026-12-14;2027-01-01
 358414007726;358;FI;Finland;mobile;DNA;2026-12-17;2027-01-01
+358414007731;358;FI;Finland;mobile;DNA;2026-12-18;2027-01-01
+358414007738;358;FI;Finland;mobile;DNA;2026-12-18;2026-12-29
 358414798441;358;FI;Finland;mobile;DNA;2024-03-11;2027-01-01
 358414812399;358;FI;Finland;mobile;DNA;2026-08-27;2027-01-01
 358414822683;358;FI;Finland;mobile;DNA;2026-07-29;2027-01-01
@@ -93720,7 +93809,6 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 447450690833;44;GB;United Kingdom;mobile;Three;2025-10-01;2026-03-11
 447450690854;44;GB;United Kingdom;mobile;Three;2025-10-01;2026-04-12
 447450690903;44;GB;United Kingdom;mobile;Three;2025-10-01;2026-12-25
-447450690963;44;GB;United Kingdom;mobile;Three;2025-10-01;2026-01-01
 447450691142;44;GB;United Kingdom;mobile;Three;2025-10-01;2026-08-29
 447450691268;44;GB;United Kingdom;mobile;Three;2025-10-01;2026-05-29
 447450691279;44;GB;United Kingdom;mobile;Three;2026-05-25;2027-01-01
@@ -99735,6 +99823,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 447504983283;44;GB;United Kingdom;mobile;EE;2026-10-11;2026-10-21
 447505145470;44;GB;United Kingdom;mobile;EE;2026-11-06;2026-11-16
 447505260851;44;GB;United Kingdom;mobile;EE;2025-05-23;2027-01-01
+447505313475;44;GB;United Kingdom;mobile;EE;2026-12-18;2026-12-28
 447505336227;44;GB;United Kingdom;mobile;EE;2025-09-04;2027-01-01
 447505451523;44;GB;United Kingdom;mobile;EE;2025-10-19;2027-01-01
 447505551506;44;GB;United Kingdom;mobile;EE;2026-10-21;2026-10-21
@@ -113291,6 +113380,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 523369143741;52;MX;Mexico;fixed_line_or_mobile;;2026-09-28;2027-01-01
 523374060129;52;MX;Mexico;fixed_line_or_mobile;;2025-11-08;2027-01-01
 523378018903;52;MX;Mexico;fixed_line_or_mobile;;2025-08-30;2027-01-01
+523378392746;52;MX;Mexico;fixed_line_or_mobile;;2026-12-18;2026-12-29
 523383190625;52;MX;Mexico;fixed_line_or_mobile;;2025-09-29;2027-01-01
 523384481727;52;MX;Mexico;fixed_line_or_mobile;;2025-04-28;2027-01-01
 523385247972;52;MX;Mexico;fixed_line_or_mobile;;2026-09-13;2027-01-01
@@ -115132,6 +115222,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 911252776053;91;IN;India;fixed_line;;2026-08-30;2026-09-19
 911683282653;91;IN;India;fixed_line;;2024-11-04;2027-01-01
 911743341424;91;IN;India;fixed_line;;2026-08-27;2027-01-01
+912271279136;91;IN;India;fixed_line;;2026-12-18;2027-01-01
 912362409187;91;IN;India;fixed_line;;2026-08-30;2026-09-19
 912367745006;91;IN;India;fixed_line;;2026-08-30;2026-09-19
 912790284702;91;IN;India;fixed_line;;2026-08-30;2026-09-19
@@ -115147,6 +115238,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 913653641190;91;IN;India;fixed_line;;2026-08-30;2026-09-19
 913653644149;91;IN;India;fixed_line;;2026-08-30;2026-09-19
 913723248871;91;IN;India;fixed_line;;2026-08-30;2026-09-19
+914471279219;91;IN;India;fixed_line;;2026-12-18;2027-01-01
 916006382061;91;IN;India;mobile;Reliance Jio;2025-08-29;2027-01-01
 916016735440;91;IN;India;mobile;;2026-03-10;2027-01-01
 916043968522;91;IN;India;mobile;;2026-08-30;2026-09-19
@@ -115320,6 +115412,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 918052344912;91;IN;India;fixed_line_or_mobile;Vodafone;2026-08-27;2027-01-01
 918052620261;91;IN;India;fixed_line_or_mobile;Vodafone;2024-11-04;2027-01-01
 918056388512;91;IN;India;fixed_line_or_mobile;Airtel;2024-05-13;2027-01-01
+918071279729;91;IN;India;fixed_line;;2026-12-18;2027-01-01
 918073151699;91;IN;India;fixed_line_or_mobile;Reliance Jio;2026-08-27;2027-01-01
 918075991560;91;IN;India;fixed_line_or_mobile;Reliance Jio;2026-08-27;2027-01-01
 918081325100;91;IN;India;mobile;Reliance Jio;2024-01-30;2027-01-01
@@ -115844,6 +115937,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 972555073945;972;IL;Israel;mobile;Annatel;2026-11-26;2027-01-01
 972555073959;972;IL;Israel;mobile;Annatel;2026-11-26;2027-01-01
 972555074366;972;IL;Israel;mobile;Annatel;2026-12-03;2026-12-03
+972555074473;972;IL;Israel;mobile;Annatel;2026-12-18;2026-12-30
 972555074997;972;IL;Israel;mobile;Annatel;2025-01-09;2027-01-01
 972555078223;972;IL;Israel;mobile;Annatel;2026-12-03;2026-12-04
 972555078527;972;IL;Israel;mobile;Annatel;2026-12-03;2026-12-04
@@ -117100,6 +117194,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 3197006528536;31;NL;Netherlands;mobile;;2026-11-11;2027-01-01
 3197006546178;31;NL;Netherlands;mobile;;2026-10-29;2026-11-26
 3197006546179;31;NL;Netherlands;mobile;;2026-10-27;2027-01-01
+3197006546713;31;NL;Netherlands;mobile;;2026-12-18;2027-01-01
 3197010204178;31;NL;Netherlands;mobile;;2024-01-04;2027-01-01
 3197010204218;31;NL;Netherlands;mobile;;2023-03-06;2027-01-01
 3197010204273;31;NL;Netherlands;mobile;;2025-05-02;2027-01-01
@@ -117445,6 +117540,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 3197010270167;31;NL;Netherlands;mobile;;2026-11-20;2026-12-27
 3197010270279;31;NL;Netherlands;mobile;;2026-12-08;2027-01-01
 3197010274120;31;NL;Netherlands;mobile;;2025-03-03;2027-01-01
+3197010274347;31;NL;Netherlands;mobile;;2026-12-18;2027-01-01
 3197010274385;31;NL;Netherlands;mobile;;2025-05-11;2027-01-01
 3197010274502;31;NL;Netherlands;mobile;;2025-08-12;2027-01-01
 3197010274515;31;NL;Netherlands;mobile;;2025-11-20;2027-01-01
@@ -126572,6 +126668,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 3197058027452;31;NL;Netherlands;mobile;;2026-12-16;2027-01-01
 3197058027457;31;NL;Netherlands;mobile;;2026-12-16;2027-01-01
 3197058027467;31;NL;Netherlands;mobile;;2026-12-06;2027-01-01
+3197058027469;31;NL;Netherlands;mobile;;2026-12-18;2027-01-01
 3197058027470;31;NL;Netherlands;mobile;;2026-12-15;2027-01-01
 3197058027486;31;NL;Netherlands;mobile;;2026-12-07;2027-01-01
 3197058027488;31;NL;Netherlands;mobile;;2026-12-16;2027-01-01
@@ -126583,6 +126680,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 3197058027522;31;NL;Netherlands;mobile;;2026-12-14;2027-01-01
 3197058027523;31;NL;Netherlands;mobile;;2026-12-12;2027-01-01
 3197058027534;31;NL;Netherlands;mobile;;2026-12-06;2027-01-01
+3197058027574;31;NL;Netherlands;mobile;;2026-12-18;2027-01-01
 3197058027575;31;NL;Netherlands;mobile;;2026-12-16;2027-01-01
 3197058027576;31;NL;Netherlands;mobile;;2026-12-11;2027-01-01
 3197058027578;31;NL;Netherlands;mobile;;2026-12-16;2027-01-01
@@ -126609,6 +126707,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 3197058027741;31;NL;Netherlands;mobile;;2026-12-14;2027-01-01
 3197058027744;31;NL;Netherlands;mobile;;2026-12-08;2027-01-01
 3197058027753;31;NL;Netherlands;mobile;;2026-12-12;2027-01-01
+3197058027761;31;NL;Netherlands;mobile;;2026-12-18;2027-01-01
 3197058027766;31;NL;Netherlands;mobile;;2026-12-08;2027-01-01
 3197058027785;31;NL;Netherlands;mobile;;2026-12-07;2027-01-01
 3197058027800;31;NL;Netherlands;mobile;;2026-12-16;2027-01-01
@@ -126627,8 +126726,10 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 3197058027858;31;NL;Netherlands;mobile;;2026-12-16;2027-01-01
 3197058027859;31;NL;Netherlands;mobile;;2026-12-16;2027-01-01
 3197058027861;31;NL;Netherlands;mobile;;2026-12-14;2027-01-01
+3197058027871;31;NL;Netherlands;mobile;;2026-12-18;2027-01-01
 3197058027876;31;NL;Netherlands;mobile;;2026-12-16;2027-01-01
 3197058027891;31;NL;Netherlands;mobile;;2026-12-16;2027-01-01
+3197058027895;31;NL;Netherlands;mobile;;2026-12-18;2027-01-01
 3197058027901;31;NL;Netherlands;mobile;;2026-12-06;2026-12-06
 3197058027907;31;NL;Netherlands;mobile;;2026-12-06;2027-01-01
 3197058027909;31;NL;Netherlands;mobile;;2026-12-06;2026-12-06
@@ -127355,6 +127456,8 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 3197058030069;31;NL;Netherlands;mobile;;2026-11-06;2027-01-01
 3197058030124;31;NL;Netherlands;mobile;;2026-12-01;2027-01-01
 3197058040200;31;NL;Netherlands;mobile;;2026-12-15;2026-12-24
+3197058040201;31;NL;Netherlands;mobile;;2026-12-18;2026-12-24
+3197058040202;31;NL;Netherlands;mobile;;2026-12-18;2026-12-24
 3197058040203;31;NL;Netherlands;mobile;;2026-12-14;2026-12-24
 3197058040204;31;NL;Netherlands;mobile;;2026-12-14;2026-12-24
 3197058040205;31;NL;Netherlands;mobile;;2026-12-14;2026-12-24
@@ -127512,6 +127615,11 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 3197058040357;31;NL;Netherlands;mobile;;2026-12-16;2027-01-01
 3197058040358;31;NL;Netherlands;mobile;;2026-12-16;2027-01-01
 3197058040359;31;NL;Netherlands;mobile;;2026-12-16;2027-01-01
+3197058040360;31;NL;Netherlands;mobile;;2026-12-18;2027-01-01
+3197058040361;31;NL;Netherlands;mobile;;2026-12-18;2027-01-01
+3197058040362;31;NL;Netherlands;mobile;;2026-12-18;2027-01-01
+3197058040363;31;NL;Netherlands;mobile;;2026-12-18;2027-01-01
+3197058040364;31;NL;Netherlands;mobile;;2026-12-18;2027-01-01
 3197058040600;31;NL;Netherlands;mobile;;2026-12-03;2027-01-01
 3197058040601;31;NL;Netherlands;mobile;;2026-12-03;2027-01-01
 3197058040602;31;NL;Netherlands;mobile;;2026-12-03;2027-01-01
@@ -136956,7 +137064,11 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 3584573989862;358;FI;Finland;mobile;AMT;2026-12-16;2027-01-01
 3584573989863;358;FI;Finland;mobile;AMT;2026-12-16;2027-01-01
 3584573989864;358;FI;Finland;mobile;AMT;2024-12-30;2027-01-01
+3584573989865;358;FI;Finland;mobile;AMT;2026-12-18;2027-01-01
+3584573989866;358;FI;Finland;mobile;AMT;2026-12-18;2027-01-01
+3584573989867;358;FI;Finland;mobile;AMT;2026-12-18;2027-01-01
 3584573989868;358;FI;Finland;mobile;AMT;2023-12-09;2027-01-01
+3584573989869;358;FI;Finland;mobile;AMT;2026-12-18;2027-01-01
 3584573989870;358;FI;Finland;mobile;AMT;2023-04-18;2027-01-01
 3584573989871;358;FI;Finland;mobile;AMT;2023-04-18;2027-01-01
 3584573989872;358;FI;Finland;mobile;AMT;2023-04-18;2027-01-01
@@ -143857,6 +143969,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 5511920838061;55;BR;Brazil;mobile;;2026-12-11;2027-01-01
 5511920838064;55;BR;Brazil;mobile;;2026-12-03;2027-01-01
 5511920838065;55;BR;Brazil;mobile;;2026-11-19;2026-12-12
+5511920838584;55;BR;Brazil;mobile;;2026-12-18;2026-12-30
 5511920838750;55;BR;Brazil;mobile;;2026-12-03;2026-12-04
 5511920838769;55;BR;Brazil;mobile;;2026-12-03;2026-12-04
 5511920839551;55;BR;Brazil;mobile;;2026-12-12;2027-01-01
@@ -143945,6 +144058,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 5573958719009;55;BR;Brazil;mobile;;2026-04-05;2027-01-01
 5573983158825;55;BR;Brazil;mobile;;2025-08-15;2027-01-01
 5574930748474;55;BR;Brazil;mobile;;2025-09-22;2027-01-01
+5574978914578;55;BR;Brazil;mobile;;2026-12-18;2027-01-01
 5575952353621;55;BR;Brazil;mobile;;2025-09-16;2027-01-01
 5575978785020;55;BR;Brazil;mobile;;2026-01-05;2026-01-09
 5575998841823;55;BR;Brazil;mobile;;2024-12-05;2027-01-01
@@ -148197,6 +148311,7 @@ number;country_calling_code;country_code;country_name;number_type;carrier;first_
 8613013300990;86;CN;China;mobile;China Unicom;2026-08-30;2026-08-30
 8613013619501;86;CN;China;mobile;China Unicom;2026-11-29;2026-12-09
 8613015530702;86;CN;China;mobile;China Unicom;2026-08-30;2026-08-30
+8613016696831;86;CN;China;mobile;China Unicom;2026-12-18;2026-12-28
 8613017777924;86;CN;China;mobile;China Unicom;2025-07-30;2027-01-01
 8613018177157;86;CN;China;mobile;China Unicom;2026-08-30;2026-08-30
 8613020366028;86;CN;China;mobile;China Unicom;2025-11-07;2027-01-01

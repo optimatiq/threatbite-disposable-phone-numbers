@@ -1,20 +1,20 @@
 {
   "feed": "disposable-phone-numbers",
-  "generated_at": "2027-01-01T23:58:43",
-  "build_date": "2027-01-01",
-  "first_seen_until": "2026-12-17",
-  "last_seen_since": "2026-01-01",
-  "row_count": 161896,
-  "added": 165,
-  "removed": 0,
+  "generated_at": "2027-01-02T03:30:20",
+  "build_date": "2027-01-02",
+  "first_seen_until": "2026-12-18",
+  "last_seen_since": "2026-01-02",
+  "row_count": 162011,
+  "added": 120,
+  "removed": 5,
   "files": {
     "numbers.txt": {
-      "bytes": 2058321,
-      "sha256": "7e35308cf21c444103a32961b51ea014c1c679e9f7d33cf455ad665c9882d264"
+      "bytes": 2059750,
+      "sha256": "348ed2a0118c4bd77b18af993a225895a7b4eefddd69d8bb82ae9372201cdbf1"
     },
     "numbers.csv": {
-      "bytes": 10979010,
-      "sha256": "e0dea28869db72297679e9f122c694897a47dd6767afb977e69cfd3d907a02a1"
+      "bytes": 10986829,
+      "sha256": "204b6d22197469ea75fe82f3d570ade7cb393cce27d9f33756e1c8b2a2a34782"
     }
   }
 }
